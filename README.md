@@ -274,7 +274,7 @@ All validation rules return structured finding objects:
 
 - A modern browser (Chrome, Firefox, Safari, Edge)
 - Node.js 22 or later (for the CLI)
-- Bun canary (for the tests, the linter and the formatter)
+- Bun 1.5 or later (for the tests, the linter and the formatter)
 
 ### Running locally
 
@@ -288,7 +288,7 @@ By default it listens on `http://localhost:8081`.
 
 ### Running tests
 
-The tool chain is [Bun](https://bun.com) canary (`bun upgrade --canary`): `bun test`, `bun lint` and `bun fmt`.
+The tool chain is [Bun](https://bun.com) 1.5 or later: `bun test`, `bun lint` and `bun fmt`.
 
 ```bash
 bun ci
