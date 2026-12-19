@@ -193,7 +193,7 @@ gh skill install ateeducacion/elpx-validator elpx-validator
 
 La arquitectura del código y el formato de los hallazgos están descritos en el [README en inglés](README.md#architecture).
 
-Las herramientas son las de [Bun](https://bun.com) canary (`bun upgrade --canary`): `bun test`, `bun lint` y `bun fmt`. La CLI publicada se ejecuta con Node.js.
+Las herramientas son las de [Bun](https://bun.com) 1.5 o posterior: `bun test`, `bun lint` y `bun fmt`. La CLI publicada se ejecuta con Node.js.
 
 ```bash
 bun ci
